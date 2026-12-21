@@ -1205,7 +1205,7 @@
       "creator": "Cloud",
       "verifier": "Cloud",
       "video": "https://www.youtube.com/embed/2aOAzyzRpEg",
-      "rating": "",
+      "rating": "Featured",
       "map": {
         "mapId": "125902956",
         "length": "Long",
@@ -2807,7 +2807,7 @@
       "creator": "Cloud",
       "verifier": "Cloud",
       "video": "https://www.youtube.com/embed/Vl9AGyCDSNg",
-      "rating": "Featured",
+      "rating": "",
       "map": {
         "mapId": "140564386",
         "length": "Medium",
@@ -2841,7 +2841,12 @@
           "link": "https://youtu.be/9YRe6qt6ts4",
           "video": "https://youtu.be/9YRe6qt6ts4"
         }
-      ]
+      ],
+      "mapId": "140564386",
+      "length": "Medium",
+      "objects": "843",
+      "uploadDate": "2026-11-24",
+      "targetRank": 51
     },
     {
       "id": 51,
