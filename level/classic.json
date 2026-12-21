@@ -1205,7 +1205,7 @@
       "creator": "Cloud",
       "verifier": "Cloud",
       "video": "https://www.youtube.com/embed/2aOAzyzRpEg",
-      "rating": "Featured",
+      "rating": "",
       "map": {
         "mapId": "125902956",
         "length": "Long",
@@ -1230,7 +1230,12 @@
       "tags": [
         "Overall"
       ],
-      "clears": []
+      "clears": [],
+      "mapId": "125902956",
+      "length": "Long",
+      "objects": "24034",
+      "uploadDate": "2026-11-27",
+      "targetRank": 23
     },
     {
       "id": 23,
