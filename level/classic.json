@@ -96,7 +96,16 @@
         "Wave"
       ],
       "targetRank": 2,
-      "clears": []
+      "clears": [
+        {
+          "player": "Timo",
+          "name": "Timo",
+          "percent": 100,
+          "date": "2026-12-22",
+          "link": "https://youtu.be/o9YgWa8k5EU",
+          "video": "https://youtu.be/o9YgWa8k5EU"
+        }
+      ]
     },
     {
       "id": 2,
