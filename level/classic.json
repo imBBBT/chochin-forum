@@ -404,6 +404,41 @@
       "targetRank": 6
     },
     {
+      "id": 1798271379739,
+      "title": "Slope",
+      "creator": "Choco",
+      "verifier": "Choco",
+      "rating": "",
+      "video": "https://www.youtube.com/embed/K-6AqmbnXBc",
+      "mapId": "154607115",
+      "length": "20s",
+      "objects": "4888",
+      "uploadDate": "2026-12-26",
+      "map": {
+        "mapId": "154607115",
+        "length": "20s",
+        "objects": "4888",
+        "uploadDate": "2026-12-26"
+      },
+      "song": {
+        "name": "8-bit Vengeance",
+        "artist": "EliteFerrex",
+        "id": "572129"
+      },
+      "description": "경사면을 겹쳐놓으면 순식간에 위로 올라가는 물리 트릭이 주된 레벨입니다. 240fps 기준 1프레임이 2개나 존재하는 고난이도 레벨이죠.",
+      "tags": [
+        "Standard",
+        "Slow Paced",
+        "Timing",
+        "Nerve Control",
+        "Chokepoints",
+        "Gimmicky",
+        "Wave"
+      ],
+      "targetRank": 9,
+      "clears": []
+    },
+    {
       "id": 8,
       "title": "chocubedchocubed",
       "creator": "Light & Choco",
@@ -2924,6 +2959,13 @@
     }
   ],
   "history": [
+    {
+      "id": 1798271379740,
+      "type": "add",
+      "title": "Slope",
+      "detail": "\"Slope\" 새로운 레벨이 9위에 등록되었습니다.",
+      "time": "2026. 12. 26."
+    },
     {
       "id": 1797860690809,
       "type": "add",
