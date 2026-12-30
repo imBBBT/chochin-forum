@@ -76,7 +76,16 @@
       "tags": [
         "Wave"
       ],
-      "clears": []
+      "clears": [
+        {
+          "player": "Choco",
+          "name": "Choco",
+          "percent": 100,
+          "date": "2026-12-30",
+          "link": "https://youtu.be/l9zl7wF0dNc",
+          "video": "https://youtu.be/l9zl7wF0dNc"
+        }
+      ]
     },
     {
       "id": 1792300840903,
