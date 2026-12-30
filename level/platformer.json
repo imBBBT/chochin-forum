@@ -9,7 +9,7 @@
       "map": {
         "mapId": "131896624",
         "length": "27s",
-        "objects": 381,
+        "objects": "381",
         "uploadDate": "2026-01-22"
       },
       "song": {
@@ -25,8 +25,21 @@
         "fps": {},
         "total": 0
       },
-      "tags": [],
-      "clears": []
+      "tags": [
+        "Standard",
+        "Nerve Control",
+        "Chokepoints",
+        "Cube",
+        "Tower"
+      ],
+      "clears": [],
+      "rating": "",
+      "mapId": "131896624",
+      "length": "27s",
+      "objects": "381",
+      "uploadDate": "2026-01-22",
+      "description": "",
+      "targetRank": 1
     }
   ],
   "history": [
