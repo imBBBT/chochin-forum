@@ -1,6 +1,40 @@
 {
   "levels": [
     {
+      "id": 1798713422212,
+      "title": "Ship Maze",
+      "creator": "Choco",
+      "verifier": "Choco",
+      "rating": "",
+      "video": "https://www.youtube.com/embed/kB2N-mvaUjw",
+      "mapId": "123494158",
+      "length": "38s",
+      "objects": "382",
+      "uploadDate": "2025-07-24",
+      "map": {
+        "mapId": "123494158",
+        "length": "38s",
+        "objects": "382",
+        "uploadDate": "2025-07-24"
+      },
+      "song": {
+        "name": "Crawing Down Medium Intensity",
+        "artist": "Sebaravila",
+        "id": "10000113"
+      },
+      "description": "미로처럼 얽힌 길을 비행기(사실 제트팩)로 탈출하세요!\n처음부터 마지막까지 당신의 숨통을 조여올 간격이 쏟아집니다.\n1년이 조금 안되는 시간동안 1위를 차지한 CC Tower를 밀어낸 레벨이기도 합니다.",
+      "tags": [
+        "Layout",
+        "Checkpointless",
+        "Maze",
+        "Nerve Control",
+        "Chokepoints",
+        "Jetpack"
+      ],
+      "targetRank": 1,
+      "clears": []
+    },
+    {
       "id": 1,
       "title": "CC Tower",
       "creator": "Choco",
@@ -43,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "id": 1798713422213,
+      "type": "add",
+      "title": "Ship Maze",
+      "detail": "\"Ship Maze\" 새로운 레벨이 1위에 등록되었습니다.",
+      "time": "2026. 12. 31."
+    },
     {
       "time": "2026-01-23 20:25",
       "type": "add",
